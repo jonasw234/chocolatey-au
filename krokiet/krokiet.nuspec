@@ -37,19 +37,22 @@
 
 ![Czkawka](https://user-images.githubusercontent.com/41945903/104711404-9cbb7400-5721-11eb-904d-9677c189f7ab.gif)
 
-*Please note* This is an automatically updated package.  If the package is outdated for more than two days, please [let me know](https://github.com/jonasw234/au-packages/issues).
+*Please note* This is an automatically updated package.  If the package is outdated for more than two days, please [let me know](https://github.com/jonasw234/chocolatey-au/issues).
     </description>
     <projectUrl>https://github.com/qarmin/czkawka</projectUrl>
     <projectSourceUrl>https://github.com/qarmin/czkawka</projectSourceUrl>
     <bugTrackerUrl>https://github.com/qarmin/czkawka/issues</bugTrackerUrl>
     <docsUrl>https://github.com/qarmin/czkawka/blob/master/instructions/Instruction.md</docsUrl>
     <iconUrl>https://cdn.statically.io/gh/qarmin/czkawka/master/data/icons/com.github.qarmin.czkawka.svg</iconUrl>
-    <packageSourceUrl>https://github.com/jonasw234/au-packages/tree/master/krokiet</packageSourceUrl>
+    <packageSourceUrl>https://github.com/jonasw234/chocolatey-au/tree/develop/krokiet</packageSourceUrl>
     <tags>duplicate finder similar images music metadata tags invalid symlinks temporary files big zeroed redundant clean czkawka</tags>
     <copyright>czkawka</copyright>
     <licenseUrl>https://github.com/qarmin/czkawka#usage-installation-compilation-requirements-license</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <releaseNotes>https://github.com/qarmin/czkawka/releases</releaseNotes>
+    <dependencies>
+      <dependency id="vcredist140" version="14.40.33810" />
+    </dependencies>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />
