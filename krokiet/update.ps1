@@ -17,14 +17,14 @@ function global:au_GetLatest {
 
     $download_page = Invoke-WebRequest -Uri $releases -UseBasicParsing
 
-    $file    = 'windows_krokiet(_gui_winversion)?\.exe$'
-    $url     = (($download_page.Content | ConvertFrom-Json).assets | Where-Object browser_download_url -Match $file).browser_download_url
-    $version = $url -split '\/download\/|\/' + $file
-    $version = $version[1]
+    $file    = 'windows_krokiet_on_windows_skia_opengl\.exe$'
+    $release = $download_page.Content | ConvertFrom-Json
+    $url     = ($release.assets | Where-Object browser_download_url -Match $file).browser_download_url
+    if (!$url) { throw "No file matching $file in release $($release.tag_name)" }
 
     return @{
         URL64   = $url
-        Version = $version
+        Version = $release.tag_name
     }
 }
 
